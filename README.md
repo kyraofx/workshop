@@ -1,6 +1,6 @@
-# 🧪 Mini Lab
+# 🔧 The Workshop
 
-Mini Lab is my personal collection of small, hands-on projects documenting my ongoing journey through software development, AI engineering, and automation.
+Workshop is my personal collection of small, hands-on projects documenting my ongoing journey through software development, AI engineering, and automation.
 
 Whenever I explore a new technology, framework, or technical concept, I apply what I learn by building a focused mini project. Each project represents an opportunity to experiment, solve problems, and develop practical technical skills.
 
@@ -62,7 +62,7 @@ Coming soon.
 
 ## 📋 Project Standards
 
-Every MiniLab project follows a consistent [README template](README_TEMPLATE.md), documenting its learning objectives, technologies, implementation, lessons learned, and limitations.
+Every Workshop project follows a consistent [README template](README_TEMPLATE.md), documenting its learning objectives, technologies, implementation, lessons learned, and limitations.
 
 ## Philosophy
 
