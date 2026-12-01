@@ -14,7 +14,7 @@ These projects are primarily educational. They may be deployed, run locally, rem
 |---|---|---|
 | [Weather App](https://github.com/kyraofx/weather-app) | External API integration | REST APIs, HTTP, JSON |
 | [Vagabond](https://github.com/kyraofx/vagabond-api) | REST API development | Python, FastAPI, Pydantic |
-| [OrderPulse] (https://github.com/kyraofx/mini-orderpulse) | Webhook integration | Python, FastAPI, Requests |
+| [OrderPulse](https://github.com/kyraofx/mini-orderpulse) | Webhook integration | Python, FastAPI, Requests |
 
 ### LLM Engineering
 
