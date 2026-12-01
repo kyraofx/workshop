@@ -1,10 +1,6 @@
-# 🧪 MiniLab
+# 🧪 Mini Lab
 
-*Learn. Build. Experiment. Repeat.*
-
-## About
-
-MiniLab is my personal collection of small, hands-on projects documenting my ongoing journey through software development, AI engineering, and automation.
+Mini Lab is my personal collection of small, hands-on projects documenting my ongoing journey through software development, AI engineering, and automation.
 
 Whenever I explore a new technology, framework, or technical concept, I apply what I learn by building a focused mini project. Each project represents an opportunity to experiment, solve problems, and develop practical technical skills.
 
@@ -18,7 +14,7 @@ These projects are primarily educational. They may be deployed, run locally, rem
 |---|---|---|
 | [Weather App](https://github.com/kyraofx/weather-app) | External API integration | REST APIs, HTTP, JSON |
 | [Vagabond](https://github.com/kyraofx/vagabond-api) | REST API development | Python, FastAPI, Pydantic |
-| OrderPulse | Webhook integration | Python, FastAPI, Requests |
+| [OrderPulse] (https://github.com/kyraofx/mini-orderpulse) | Webhook integration | Python, FastAPI, Requests |
 
 ### LLM Engineering
 
