@@ -7,33 +7,35 @@ Whenever I explore a new technology, framework, or technical concept, I apply wh
 These projects are primarily educational. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended to be production-ready or actively maintained.
 
 
+
 ## Project Directory
 
 ### APIs & Integrations
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Weather App](https://github.com/kyraofx/weather-app) | External API Integration | REST APIs, HTTP, JSON |
-| [Vagabond API](https://github.com/kyraofx/vagabond-api) | REST API Development | Python, FastAPI, Pydantic |
+| [Weatherly](https://github.com/kyraofx/mini-weatherly) | External API Integration | HTML, CSS, JavaScript, Open-Meteo API |
+| [Vagabond API](https://github.com/kyraofx/mini-vagabond-api) | REST API Development | Python, FastAPI, Pydantic |
 | [OrderPulse](https://github.com/kyraofx/mini-orderpulse) | Webhook Integration | Python, FastAPI, Requests, Pydantic |
 
 ### LLM Engineering
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [InquiryFlow](https://github.com/kyraofx/inquiryflow) | LLM API Integration | Python, Groq API, pandas, Streamlit |
+| [InquiryFlow](https://github.com/kyraofx/mini-inquiryflow) | LLM API Integration | Python, Groq API, OpenAI SDK, pandas, Streamlit |
 
 ### Web Development
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Cool Calculator](https://github.com/kyraofx/cool-calculator) | Interactive Web Development | HTML, CSS, JavaScript |
+| [Cool Calculator](https://github.com/kyraofx/mini-cool-calculator) | Interactive Web Development | HTML, CSS, JavaScript |
 
 ### Game Development
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Jumpy Frog](https://github.com/kyraofx/jumpy_frog) | Browser Game Development | HTML, CSS, JavaScript, Canvas API |
+| [Jumpy Frog](https://github.com/kyraofx/mini-jumpy-frog) | Browser Game Development | HTML, CSS, JavaScript, Canvas API |
+
 
 ### Workflow Automation
 
