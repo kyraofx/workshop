@@ -2,7 +2,7 @@
 
 [A brief description of what the project does.]
 
-*Part of [MiniLab](https://github.com/kyraofx/minilab) — a collection of hands-on technical learning projects.*
+*Part of [Workshop](https://github.com/kyraofx/workshop) — a collection of hands-on technical learning projects.*
 
 **Category:** [Learning category]  
 **Learning Focus:** [Primary technology or technical concept]  
@@ -46,8 +46,8 @@
 
 ---
 
-### About MiniLab
+### About Workshop
 
-MiniLab is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
+Workshop is my personal collection of small technical projects created to explore technologies through hands-on learning and experimentation.
 
 Projects are intentionally limited in scope. They may be deployed, run locally, remain experimental, or be unfinished. They are not intended for production use or active maintenance.
