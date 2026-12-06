@@ -1,0 +1,10 @@
+.env
+.env.*
+**/.env
+**/.env.*
+.venv/
+venv/
+.azure/
+__pycache__/
+.DS_Store
+.streamlit/secrets.toml
