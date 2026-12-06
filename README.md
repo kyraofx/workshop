@@ -24,11 +24,6 @@ These projects are primarily educational. They may be deployed, run locally, rem
 |---|---|---|
 | [InquiryFlow](https://github.com/kyraofx/mini-inquiryflow) | LLM API Integration | Python, Groq API, OpenAI SDK, pandas, Streamlit |
 | [Meeting Summary](https://github.com/kyraofx/meeting-summary) | Structured Outputs, LLM Performance & Evaluation | Python, Streamlit, OpenRouter API, OpenAI SDK, Pydantic, pytest |
-
-### Chatbots
-
-| Project | Learning Focus | Technologies |
-|---|---|---|
 | [Basic Chatbot](https://github.com/kyraofx/mini-chatbot) | Conversational LLM Integration, Session Memory, Summaries, and Usage Tracking | Python, Streamlit, OpenRouter API, certifi |
 
 ### Web Development
