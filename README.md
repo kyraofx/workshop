@@ -15,7 +15,7 @@ These projects are primarily educational. They may be deployed, run locally, rem
 | Project | Learning Focus | Technologies |
 |---|---|---|
 | [Weatherly](https://github.com/kyraofx/mini-weatherly) | External API Integration | HTML, CSS, JavaScript, Open-Meteo API |
-| [Vagabond API](https://github.com/kyraofx/mini-vagabond-api) | REST API Development | Python, FastAPI, Pydantic |
+| [Vagabond API](https://github.com/kyraofx/mini-fastapi) | REST API Development | Python, FastAPI, Pydantic |
 | [Mini Webhook](https://github.com/kyraofx/mini-webhook) | Webhook Integration | Python, FastAPI, Requests, Pydantic |
 
 ### LLM Engineering
