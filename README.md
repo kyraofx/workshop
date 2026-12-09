@@ -10,14 +10,6 @@ These projects are primarily educational. They may be deployed, run locally, rem
 
 ## Project Directory
 
-### APIs & Integrations
-
-| Project | Learning Focus | Technologies |
-|---|---|---|
-| [Weather App](https://github.com/kyraofx/mini-weatherly) | External API Integration | HTML, CSS, JavaScript, Open-Meteo API |
-| [Vagabond API](https://github.com/kyraofx/mini-fastapi) | REST API Development | Python, FastAPI, Pydantic |
-| [Mini Webhook](https://github.com/kyraofx/mini-webhook) | Webhook Integration | Python, FastAPI, Requests, Pydantic |
-
 ### LLM Engineering
 
 | Project | Learning Focus | Technologies |
@@ -25,6 +17,14 @@ These projects are primarily educational. They may be deployed, run locally, rem
 | [Customer Classification](https://github.com/kyraofx/mini-llm-api) | LLM API Integration | Python, Groq API, OpenAI SDK, pandas, Streamlit |
 | [Meeting Summary](https://github.com/kyraofx/mini-meeting-summary) | Structured Outputs, LLM Performance & Evaluation | Python, Streamlit, OpenRouter API, OpenAI SDK, Pydantic, pytest |
 | [Basic Chatbot](https://github.com/kyraofx/mini-chatbot) | Conversational LLM Integration, Session Memory, Summaries, and Usage Tracking | Python, Streamlit, OpenRouter API, certifi |
+
+### APIs & Integrations
+
+| Project | Learning Focus | Technologies |
+|---|---|---|
+| [Weather App](https://github.com/kyraofx/mini-weatherly) | External API Integration | HTML, CSS, JavaScript, Open-Meteo API |
+| [Vagabond API](https://github.com/kyraofx/mini-fastapi) | REST API Development | Python, FastAPI, Pydantic |
+| [Webhook Receiver](https://github.com/kyraofx/mini-webhook) | Webhook Integration | Python, FastAPI, Requests, Pydantic |
 
 ### Web Development
 
