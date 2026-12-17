@@ -45,7 +45,9 @@ Coming soon.
 
 ### MCP & Tool Integration
 
-Coming soon.
+| Project | Learning Focus | Technologies |
+|---|---|---|
+| [Witcher Contract Board](https://github.com/kyraofx/mini-mcp-witcher) | Model Context Protocol: Tools, Resources, Prompts, and an LLM Chat Client | Python, MCP Python SDK, Pydantic, OpenRouter API, OpenAI SDK, MCP Inspector |
 
 ### AI Agents & Orchestration
 
