@@ -47,7 +47,7 @@ Coming soon.
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Witcher Contract Board](https://github.com/kyraofx/mini-mcp-witcher) | Model Context Protocol: Tools, Resources, Prompts, and an LLM Chat Client | Python, MCP Python SDK, Pydantic, OpenRouter API, OpenAI SDK, MCP Inspector |
+| [Witcher Contract Board](https://github.com/kyraofx/mini-mcp-witcher) | MCP: Tools, Resources, Prompts, and an LLM Chat Client | Python, MCP Python SDK, Pydantic, OpenRouter API, OpenAI SDK, MCP Inspector |
 | [RAWG Game Lookup](https://github.com/kyraofx/mini-mcp-rawg) | MCP Server Development: Wrapping an External API Safely | Python, MCP Python SDK, HTTPX, RAWG API, python-dotenv, Claude Code |
 
 ### AI Agents & Orchestration
