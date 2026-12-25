@@ -52,7 +52,9 @@ Coming soon.
 
 ### AI Agents & Orchestration
 
-Coming soon.
+| Project | Learning Focus | Technologies |
+|---|---|---|
+| [Research Agent](https://github.com/kyraofx/mini-research-agent) | Agent Loops, Tool Routing, and LangGraph State | Python, LangGraph, LangChain, OpenRouter API, DuckDuckGo, Open-Meteo API, ExchangeRate-API, pytest |
 
 ### RAG & Knowledge Retrieval
 
