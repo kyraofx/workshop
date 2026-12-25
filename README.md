@@ -22,7 +22,7 @@ These projects are primarily educational. They may be deployed, run locally, rem
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Weather App](https://github.com/kyraofx/mini-weatherly) | External API Integration | HTML, CSS, JavaScript, Open-Meteo API |
+| [Weather App](https://github.com/kyraofx/mini-weatherly) · [Live](https://kyraofx.github.io/mini-weatherly/) | External API Integration | HTML, CSS, JavaScript, Open-Meteo API |
 | [Vagabond API](https://github.com/kyraofx/mini-fastapi) | REST API Development | Python, FastAPI, Pydantic |
 | [Webhook Receiver](https://github.com/kyraofx/mini-webhook) | Webhook Integration | Python, FastAPI, Requests, Pydantic |
 
@@ -30,13 +30,13 @@ These projects are primarily educational. They may be deployed, run locally, rem
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Cool Calculator](https://github.com/kyraofx/mini-cool-calculator) | Interactive Web Development | HTML, CSS, JavaScript |
+| [Cool Calculator](https://github.com/kyraofx/mini-cool-calculator) · [Live](https://kyraofx.github.io/mini-cool-calculator/) | Interactive Web Development | HTML, CSS, JavaScript |
 
 ### Game Development
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Jumpy Frog](https://github.com/kyraofx/mini-jumpy-frog) | Browser Game Development | HTML, CSS, JavaScript, Canvas API |
+| [Jumpy Frog](https://github.com/kyraofx/mini-jumpy-frog) · [Live](https://kyraofx.github.io/mini-jumpy-frog/) | Browser Game Development | HTML, CSS, JavaScript, Canvas API |
 
 ### Workflow Automation
 
@@ -59,7 +59,7 @@ Coming soon.
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Digit Recognizer](https://github.com/kyraofx/mini-digit-recognizer) | Deep Learning with CNNs | Python, PyTorch, Gradio, ONNX |
+| [Digit Recognizer](https://github.com/kyraofx/mini-digit-recognizer) · [Live](https://kyraofx.github.io/mini-digit-recognizer/) | Deep Learning with CNNs | Python, PyTorch, Gradio, ONNX |
 
 ### RAG & Knowledge Retrieval
 
