@@ -56,6 +56,12 @@ Coming soon.
 |---|---|---|
 | [Research Agent](https://github.com/kyraofx/mini-research-agent) | Agent Loops, Tool Routing, and LangGraph State | Python, LangGraph, LangChain, OpenRouter API, DuckDuckGo, Open-Meteo API, ExchangeRate-API, pytest |
 
+### Deep Learning
+
+| Project | Learning Focus | Technologies |
+|---|---|---|
+| [Digit Recognizer](https://github.com/kyraofx/mini-digit-recognizer) · [Live](https://kyraofx.github.io/mini-digit-recognizer/) | CNNs, the PyTorch Training Loop, and Running a Model in the Browser | Python, PyTorch, torchvision, MNIST, Gradio, ONNX, ONNX Runtime Web, JavaScript, GitHub Pages, pytest |
+
 ### RAG & Knowledge Retrieval
 
 Coming soon.
