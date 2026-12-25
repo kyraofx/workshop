@@ -14,7 +14,7 @@ These projects are primarily educational. They may be deployed, run locally, rem
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Customer Classification](https://github.com/kyraofx/mini-llm-api) | LLM API Integration | Python, Groq API, OpenAI SDK, pandas, Streamlit |
+| [Customer Classification](https://github.com/kyraofx/mini-llm-api) | LLM API Integration | Python, OpenRouter API, pandas, Streamlit |
 | [Meeting Summary](https://github.com/kyraofx/mini-meeting-summary) | Structured LLM Outputs | Python, OpenRouter API, Pydantic, Streamlit |
 | [Basic Chatbot](https://github.com/kyraofx/mini-chatbot) | Conversational LLM Integration | Python, OpenRouter API, Streamlit |
 
