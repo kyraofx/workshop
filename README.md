@@ -15,8 +15,8 @@ These projects are primarily educational. They may be deployed, run locally, rem
 | Project | Learning Focus | Technologies |
 |---|---|---|
 | [Customer Classification](https://github.com/kyraofx/mini-llm-api) | LLM API Integration | Python, Groq API, OpenAI SDK, pandas, Streamlit |
-| [Meeting Summary](https://github.com/kyraofx/mini-meeting-summary) | Structured Outputs, LLM Performance & Evaluation | Python, Streamlit, OpenRouter API, OpenAI SDK, Pydantic, pytest |
-| [Basic Chatbot](https://github.com/kyraofx/mini-chatbot) | Conversational LLM Integration, Session Memory, Summaries, and Usage Tracking | Python, Streamlit, OpenRouter API, certifi |
+| [Meeting Summary](https://github.com/kyraofx/mini-meeting-summary) | Structured LLM Outputs | Python, OpenRouter API, Pydantic, Streamlit |
+| [Basic Chatbot](https://github.com/kyraofx/mini-chatbot) | Conversational LLM Integration | Python, OpenRouter API, Streamlit |
 
 ### APIs & Integrations
 
@@ -38,7 +38,6 @@ These projects are primarily educational. They may be deployed, run locally, rem
 |---|---|---|
 | [Jumpy Frog](https://github.com/kyraofx/mini-jumpy-frog) | Browser Game Development | HTML, CSS, JavaScript, Canvas API |
 
-
 ### Workflow Automation
 
 Coming soon.
@@ -47,20 +46,20 @@ Coming soon.
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Witcher Contract Board](https://github.com/kyraofx/mini-mcp-witcher) | MCP: Tools, Resources, Prompts, and an LLM Chat Client | Python, MCP Python SDK, Pydantic, OpenRouter API, OpenAI SDK, MCP Inspector |
-| [RAWG Game Lookup](https://github.com/kyraofx/mini-mcp-rawg) | MCP Server Development: Wrapping an External API Safely | Python, MCP Python SDK, HTTPX, RAWG API, python-dotenv, Claude Code |
+| [Witcher Contract Board](https://github.com/kyraofx/mini-mcp-witcher) | MCP Server and Client Development | Python, MCP Python SDK, OpenRouter API, Pydantic |
+| [RAWG Game Lookup](https://github.com/kyraofx/mini-mcp-rawg) | MCP Server Development | Python, MCP Python SDK, RAWG API |
 
 ### AI Agents & Orchestration
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Research Agent](https://github.com/kyraofx/mini-research-agent) | Agent Loops, Tool Routing, and LangGraph State | Python, LangGraph, LangChain, OpenRouter API, DuckDuckGo, Open-Meteo API, ExchangeRate-API, pytest |
+| [Research Agent](https://github.com/kyraofx/mini-research-agent) | AI Agent Development | Python, LangGraph, LangChain, OpenRouter API |
 
 ### Deep Learning
 
 | Project | Learning Focus | Technologies |
 |---|---|---|
-| [Digit Recognizer](https://github.com/kyraofx/mini-digit-recognizer) · [Live](https://kyraofx.github.io/mini-digit-recognizer/) | CNNs, the PyTorch Training Loop, and Running a Model in the Browser | Python, PyTorch, torchvision, MNIST, Gradio, ONNX, ONNX Runtime Web, JavaScript, GitHub Pages, pytest |
+| [Digit Recognizer](https://github.com/kyraofx/mini-digit-recognizer) | Deep Learning with CNNs | Python, PyTorch, Gradio, ONNX |
 
 ### RAG & Knowledge Retrieval
 
